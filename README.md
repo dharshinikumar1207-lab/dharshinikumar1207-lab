@@ -1,16 +1,37 @@
-## Hi there 👋
+👋 Hi, I'm Rajadharshini
 
-<!--
-**dharshinikumar1207-lab/dharshinikumar1207-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech Information Technology Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub Portfolio!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 About Me
+
+- B.Tech Information Technology Student
+- Interested in Programming and Web Development
+- Learning Python and JavaScript
+- Aspiring Software Developer
+
+💻 Technical Skills
+
+- HTML
+- CSS
+- JavaScript
+- Python
+- Git & GitHub
+
+🎯 Career Goal
+
+To become a skilled Software Developer and create useful applications using modern technologies.
+
+📚 Education
+
+Sir Isaac Newton College of Engineering and Technology
+Department: Information Technology
+
+🌱 Currently Learning
+
+- Web Development
+- Programming
+- Version Control using GitHub
+
+Thank you for visiting my profile!
